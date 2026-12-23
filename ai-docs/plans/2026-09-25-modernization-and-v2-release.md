@@ -111,7 +111,7 @@ CommonJS: `module.exports = isAnImageUrl`, with `isAnImageUrl.default` and `isAn
 ## Phases
 
 ### Phase 0: survey and baseline (2026-09-25, no package code changed)
-- [x] Cloned to `D:\m4bwa\Claude\Projects\Ai\is-an-image-url`; survey output in the survey note
+- [x] Cloned; survey output in the survey note
 - [x] Old build and tests run as they are: `npm test` exit 1 (xo 0.25 crash), nyc 14 crash, ava alone 5 of 5 against the internet; logged
 - [x] Golden capture from the published 1.0.4 committed under `test/golden/` with its script, `codec.cjs` and `fixture-server.cjs`
 - [x] everlast registered (mode repo; sync off for this no-push run, push after the review); AGENTS.md, CLAUDE.md (import line first), Copilot pointer
@@ -243,7 +243,7 @@ gh repo edit m4bwav/is-an-image-url --description "Checks whether a URL points t
 gh api -X PATCH repos/m4bwav/is-an-image-url -f 'security_and_analysis[secret_scanning][status]=enabled' -f 'security_and_analysis[secret_scanning_push_protection][status]=enabled'
 gh api -X PUT repos/m4bwav/is-an-image-url/private-vulnerability-reporting
 gh api -X PUT repos/m4bwav/is-an-image-url/actions/permissions/workflow -f default_workflow_permissions=read -F can_approve_pull_request_reviews=false
-python D:/m4bwa/Claude/Projects/Ai/everlast-protocol/scripts/everlast.py project register D:/m4bwa/Claude/Projects/Ai/is-an-image-url --mode repo --sync push
+python ../everlast-protocol/scripts/everlast.py project register the repository root --mode repo --sync push
 ```
 
 ## Next single action

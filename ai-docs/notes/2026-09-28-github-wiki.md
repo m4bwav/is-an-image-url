@@ -31,7 +31,7 @@ Pages: Home, Getting started, API reference, How the answer is decided, Commands
 
 ## Where the pages are
 
-`D:\m4bwa\Claude\Projects\Ai\is-an-image-url.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/is-an-image-url.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `How-The-Answer-Is-Decided.md`, `Commands.md`, `Edge-Cases-and-Errors.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
+`..\is-an-image-url.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/is-an-image-url.wiki.git`. Files: `Home.md`, `Getting-Started.md`, `API-Reference.md`, `How-The-Answer-Is-Decided.md`, `Commands.md`, `Edge-Cases-and-Errors.md`, `Recipes.md`, `Versions-and-Upgrading.md`, `FAQ.md`, `Development.md`, `_Sidebar.md`, `_Footer.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
 
 ## How it was published
 
@@ -39,7 +39,7 @@ The wiki repository already held GitHub's placeholder (commit `83823de`, "Initia
 
 ## Updating the wiki later
 
-1. `git -C D:\m4bwa\Claude\Projects\Ai\is-an-image-url.wiki pull --ff-only`, then edit the pages.
+1. `git -C ..\is-an-image-url.wiki pull --ff-only`, then edit the pages.
 2. Re-verify in a scratch folder outside the repository:
    - `npm init -y`, then `npm install is-an-image-url@<new> typescript@6 @types/node@24 is-image@3.1.0 is-image-300@npm:is-image@3.0.0`, and copy in `2026-09-28-wiki-verify.mjs` with `VERSION` changed. The script changes to its own folder, so no `cd` is needed.
    - In more scratch folders: `is-an-image-url@1.0.4` with `is-image-300@npm:is-image@3.0.0`, `is-an-image-url@1.0.3`, and the npm packages `deno` and `bun`.
